@@ -1,0 +1,16 @@
+Entitlement Name,Description,Application
+Financial Report Viewer,"Grants read-only access to view quarterly and annual financial reports in the corporate reporting dashboard.",Finance Portal
+SAP_GRP_FI_AP_01,"SAP FI-AP posting authorization level 01 for company code 1000.",SAP ERP
+HR Self-Service,"Allows employees to view and update their own personal information such as address, phone number, and emergency contacts.",Workday
+AD-GRP-PRD-SQLDB-RW,"AD group granting read-write to PRD SQL database cluster.",Active Directory
+Jira Project Access,"Provides the ability to create, view, and comment on issues within the Engineering team's Jira project boards.",Jira
+CN=APP_RBAC_L3_FUNC2,CN=APP_RBAC_L3_FUNC2,LDAP
+Salesforce CRM Standard User,"Standard user access to Salesforce CRM for managing customer accounts, contacts, opportunities, and sales pipeline activities.",Salesforce
+VPN-CORP-SPLIT-TUNNEL-GRP,"Corp VPN split tunnel group membership for remote connectivity.",Cisco VPN
+Expense Report Submitter,"Allows the user to create and submit expense reports for reimbursement through the company's expense management system.",Concur
+SVC_ACCT_BATCH_PROC_TIER2,"Tier 2 batch processing service account entitlement for scheduled job execution in middleware layer.",Middleware Platform
+Marketing Content Editor,"Grants permission to create, edit, and publish marketing content including blog posts, landing pages, and email campaigns.",HubSpot
+AWS-IAM-ROLE-EC2-FULL,"arn:aws:iam::role/EC2FullAccess - IAM role assumption for EC2.",AWS
+Building Access - Floor 3,"Provides badge access to Floor 3 of the main office building during standard business hours (7 AM - 7 PM).",Physical Security
+GRP_NESTED_OU_DELEG_T1_MGMT,"Tier 1 delegated OU management nested group for identity lifecycle operations.",Active Directory
+Zoom Pro License,"Provides a Zoom Pro license for hosting meetings with up to 300 participants and recording capabilities.",Zoom
